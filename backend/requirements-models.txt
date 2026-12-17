@@ -1,0 +1,10 @@
+# Optional pretrained encoders. Install on the GPU worker (or any machine that will embed with them).
+# perch2: Perch 2.0 weights download from Kaggle (www.kaggle.com) on first use.
+perch-hoplite==1.0.2
+kagglehub==0.3.13
+tensorflow==2.22.0
+# aves: AVES weights download from storage.googleapis.com on first use.
+# avex: AVES-2 weights download from Hugging Face (huggingface.co + its file CDN) on first use.
+torch==2.16.0
+torchaudio==2.11.1
+avex==1.4.0
